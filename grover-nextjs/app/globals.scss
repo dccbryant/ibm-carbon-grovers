@@ -1,0 +1,37 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: black;
+  /* letterbox/pillarbox area */
+}
+
+.fullscreen-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  /* fill screen */
+  width: 100vw;
+  background: black;
+}
+
+.aspect-box {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  height: 100%;
+  max-width: 1920px;
+  max-height: 1080px;
+  background: #21272A;
+  /* your frame background */
+}
+
+
+:root {
+  --stage-bg: #121619;
+}
+
+* {
+  user-select: none;
+}

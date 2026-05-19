@@ -1,0 +1,27 @@
+.panel {
+  position: absolute;
+  width: 21.76vh;
+  height: 24.54vh;
+  left: 22.59vh;
+  top: 75.09vh;
+  background: #4D5358;
+  border-radius: 0.74vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.arrow {
+  font-size: 48px;
+  font-weight: 400;
+  color: #fff;
+  line-height: 1;
+}
+
+.disabled {
+  opacity: 0.3;
+  pointer-events: none;
+  cursor: default;
+}

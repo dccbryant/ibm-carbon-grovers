@@ -1,0 +1,52 @@
+.panel {
+    position: absolute;
+    width: 43.98vh;
+    height: 74.35vh;
+    left: 0.37vh;
+    top: 0.37vh;
+    background: #343A3F;
+    border-radius: 0.74vh;
+
+    display: flex;
+    flex-direction: column;
+    padding: 2.5vh; // gives some breathing room
+    box-sizing: border-box;
+
+}
+
+.title {
+    font-family: 'IBM Plex Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 2.96vh;
+    line-height: 120%;
+    color: #FFFFFF;
+    margin-bottom: 1.5vh; // space between title and description
+}
+
+.description {
+  width: 100%;
+  height: 100%;        /* fill the available panel space */
+  overflow: hidden;    /* Textfit needs this so it doesn’t scroll */
+  display: flex;
+  align-items: center; /* optional, vertical centering */
+  justify-content: center;
+  text-align: left;
+  color: #E0E0E0;
+  font-size: 2vh;      // scales with viewport height
+  line-height: 1.4;
+}
+
+.divider {
+    border: 0.07vh solid #697077;
+    margin: 2vh 0; // flexible spacing instead of absolute top
+}
+
+.secondary {
+    font-family: 'IBM Plex Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #bbb;
+}

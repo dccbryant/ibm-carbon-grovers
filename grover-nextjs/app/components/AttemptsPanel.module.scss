@@ -1,0 +1,29 @@
+.panel {
+  position: absolute;
+  width: 21.85vh;              // 236px
+  height: 24.54vh;             // 265px
+  left: 0.37vh;                // 4px
+  top: 75.09vh;                // 811px
+  background: #4D5358;
+  border-radius: 0.74vh;       // 8px
+  font-family: 'IBM Plex Sans', sans-serif;
+  color: #F4F4F4;
+}
+
+.label {
+  position: absolute;
+  left: 1.85vh;                // 20px
+  top: 1.85vh;
+  font-weight: 600;
+  font-size: 1.48vh;           // 16px
+  line-height: 120%;
+}
+
+.value {
+  position: absolute;
+  left: 1.85vh;
+  bottom: 1.85vh;
+  font-weight: 300;
+  font-size: 4.44vh;           // 48px
+  line-height: 120%;
+}
