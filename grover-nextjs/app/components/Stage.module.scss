@@ -1,0 +1,15 @@
+.stageWrapper {
+  width: 100%;
+  height: 100%;
+  padding: 5.925vh;
+  box-sizing: border-box;
+  background: transparent; // Stage now owns the backdrop
+  // background: var(--stage-bg);
+}
+
+.stageWrapper canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+}

@@ -1,0 +1,75 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999; // ensure above everything
+}
+
+.modal {
+  background: #343A3F;
+  border-radius: 0.4vw;       // ~8px at 1920
+  padding: 4.4vh;             // ~48px at 1080
+  width: 65.7vw;              // ~1260px at 1920
+  height: 71.7vh;             // ~775px at 1080
+  display: flex;
+  flex-direction: column;
+  gap: 5.9vh;                 // ~64px
+  overflow-y: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-family: 'IBM Plex Sans';
+  font-size: 5vh;             // ~54px
+  font-weight: 300;
+  color: #fff;
+}
+
+.close {
+  background: none;
+  border: none;
+  font-size: 3vh;             // ~32px
+  color: #f4f4f4;
+  cursor: pointer;
+}
+
+.content {
+  display: flex;
+  flex-direction: row;
+  gap: 4vw;
+  flex: 1;
+}
+
+.left, .right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3.7vh; // ~40px
+}
+
+.section h3 {
+  font-size: 1.85vh;   // ~20px
+  font-weight: 400;
+  margin-bottom: 0.75vh;
+  color: #fff;
+}
+
+.section p {
+  font-size: 1.48vh;   // ~16px
+  line-height: 1.38;
+  color: #e0e0e0;
+}
+
+@media (max-width: 1000px) {
+  .content {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,114 @@
+.panel {
+  position: absolute;
+  width: 43.98vh;
+  height: 24.54vh;
+  left: 0.37vh;
+  top: 50.19vh;
+  background: #4D5358;
+  border-radius: 0.74vh;
+  font-family: 'IBM Plex Sans', sans-serif;
+  color: #F4F4F4;
+  padding: 2.22vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 2.22vh;    // 24px
+  line-height: 120%;
+  color: #f4f4f4;
+}
+
+.statusTag {
+  width: 7.41vh;        // 80px
+  height: 2.96vh;       // 32px
+  background: #a6c8ff;
+  border-radius: 1.48vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.label {
+  font-size: 1.11vh;    // 12px
+  line-height: 1.48vh;  // 16px
+  letter-spacing: 0.03vh;
+  color: #002d9c;
+  text-transform: capitalize;
+}
+
+.details {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 1.11vh;
+  line-height: 1.48vh;
+  letter-spacing: 0.03vh;
+  color: #E0E0E0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.11vh;
+}
+
+.statRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.statGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.37vh;
+}
+
+.statLabel {
+  position: absolute;
+  left: 2.22vh;
+  top: 16.67vh;                // 180px -> 16.67vh
+  font-family: 'IBM Plex Sans';
+  font-size: 1.11vh;
+  line-height: 1.48vh;
+  color: #e0e0e0;
+  letter-spacing: 0.03vh;
+}
+
+.statValue {
+  position: absolute;
+  left: 2.59vh;                // 28px -> 2.59vh
+  top: 18.33vh;                // 198px -> 18.33vh
+  font-family: 'IBM Plex Sans';
+  font-size: 4.44vh;           // 48px -> 4.44vh
+  font-weight: 300;
+  line-height: 120%;
+  color: #f4f4f4;
+}
+
+.statLabelRight {
+  position: absolute;
+  left: 17.22vh;               // 186px -> 17.22vh
+  top: 16.67vh;
+  font-family: 'IBM Plex Sans';
+  font-size: 1.11vh;
+  line-height: 1.48vh;
+  color: #e0e0e0;
+  letter-spacing: 0.03vh;
+}
+
+.statValueRight {
+  position: absolute;
+  left: 17.22vh;
+  top: 18.33vh;
+  font-family: 'IBM Plex Sans';
+  font-size: 4.44vh;
+  font-weight: 300;
+  line-height: 120%;
+  color: #f4f4f4;
+}

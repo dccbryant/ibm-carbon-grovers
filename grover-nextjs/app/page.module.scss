@@ -1,0 +1,111 @@
+.root {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  background: var(--stage-bg);
+  grid-template-columns: 43.98vh 1fr;
+}
+
+// .menu {
+//   display: flex;
+//   flex-direction: column;
+//   width: 43.98vh; // 475px at 1080px tall viewport
+//   height: 100vh;
+// }
+
+
+// .stage {
+//   flex: 1;
+//   // background: transparent;
+//   min-width: 0;
+  
+//   width: calc(100vw - 43.98vh); // full width minus menu width
+//   height: 100vh;
+  
+//   // overflow: hidden;
+//   position: relative;
+// }
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.stage {
+  // background: var(--stage-bg);
+  background: transparent;
+  overflow: hidden;
+  position: relative;
+}
+
+
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: auto;
+  z-index: 10;
+
+  display: flex;
+  justify-content: flex-start; // aligns left
+  align-items: center; // centers vertically
+}
+
+
+.overlayContent {
+  margin-left: 48vh; // 450px
+  display: flex;
+  flex-direction: column;
+  gap: 2.96vh; // 32px
+}
+
+.overlayText {
+  max-width: 78.7vh; // 850px
+  text-align: left;
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-size: 8.89vh; // 96px
+  line-height: 120%;
+  color: white;
+}
+
+
+// .overlayText {
+
+//   left: -500px; // move right of Queen card
+//   max-width: 850px; // shorter wrap
+//   text-align: left;
+//   font-family: 'IBM Plex Sans';
+//   font-style: normal;
+//   font-weight: 300;
+//   font-size: 96px;
+//   line-height: 120%;
+//   color: white;
+// }
+.overlayButton {
+  background: #0F62FE;
+  color: white;
+  font-family: 'IBM Plex Sans';
+  font-size: 1.48vh; // 16px
+  line-height: 2.04vh; // 22px
+  height: 4.44vh; // 48px
+  width: 27.5vh; // 297px
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.48vh; // 16px
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.arrowIcon {
+  width: 1.85vh; // 20px
+  height: 1.85vh;
+  background: white;
+}

@@ -1,0 +1,60 @@
+.panel {
+  position: absolute;
+  width: 43.98vh;
+  height: 24.54vh;
+  left: 0.37vh;
+  top: 0.37vh;
+  background: #21272A;
+  border-radius: 0.74vh;
+  color: #fff;
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+
+.title {
+  position: absolute;
+  left: 1.85vh;            // 20 / 1080
+  top: 1.48vh;             // 16 / 1080
+  font-size: 2.96vh;       // 32 / 1080
+  line-height: 120%;
+  font-weight: 300;
+  color: #fff;
+  max-width: 32.41vh;      // 350 / 1080
+}
+
+.highlight {
+  font-weight: 600;
+}
+
+.description {
+  position: absolute;
+  left: 1.85vh;            // 20 / 1080
+  top: 18.98vh;            // 205 / 1080
+  width: 20.37vh;          // 220 / 1080
+  font-weight: 400;
+  font-size: 1.48vh;       // 16 / 1080
+  line-height: 140%;
+  color: #A8A8A8;
+}
+
+.button {
+  position: absolute;
+  width: 8.7vh;            // 94 / 1080
+  height: 3.15vh;          // 34 / 1080
+  border: 0.37vh solid #C6C6C6;  // 4px -> 0.37vh
+  border-radius: 0.37vh;
+  font-size: 1.48vh;       // 16 / 1080
+  line-height: 140%;
+  color: #C6C6C6;
+  background: transparent;
+  text-transform: capitalize;
+}
+
+.exit {
+  left: 33.43vh;           // 361 / 1080
+  top: 19.54vh;            // 211 / 1080
+}
+
+.info {
+  left: 33.43vh;           // 361 / 1080
+  top: 14.91vh;            // 161 / 1080
+}
